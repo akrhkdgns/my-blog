@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "today-i-learned",
+    "title": "오늘 배운 것",
+    "date": "2026-12-16",
+    "description": "클로드 코드로 블로그를 만들면서 배운 HTML, CSS, JavaScript의 역할을 정리했습니다.",
+    "tags": ["TIL", "HTML", "CSS", "JavaScript"]
+  },
+  {
+    "slug": "hello-world",
+    "title": "블로그를 시작합니다",
+    "date": "2026-12-16",
+    "description": "프레임워크 없이 HTML, CSS, JavaScript만으로 만든 블로그의 첫 글입니다.",
+    "tags": ["일상", "블로그"]
+  },
+  {
+    "slug": "markdown-guide",
+    "title": "마크다운 문법 모음",
+    "date": "2026-12-15",
+    "description": "이 블로그에서 쓸 수 있는 마크다운 문법을 한눈에 정리했습니다.",
+    "tags": ["마크다운", "가이드"]
+  },
+  {
+    "slug": "readable-design",
+    "title": "읽기 좋은 블로그를 위한 디자인 원칙",
+    "date": "2026-12-10",
+    "description": "글자 크기, 줄 간격, 다크 모드, 모바일까지 — 이 블로그의 디자인 기준을 소개합니다.",
+    "tags": ["디자인", "CSS"]
+  }
+]
